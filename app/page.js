@@ -233,7 +233,7 @@ export default function Home() {
             {/* WhatsApp */}
             <a
               className="action-btn whatsapp"
-              href="https://wa.me/916382469764?text=Hi%20Sarrah%2C%20I%20found%20your%20contact%20via%20Zorivo!"
+              href="https://wa.me/916382469764?text=Hi%2C%20I%27m%20interested%20in%20your%20services!"
               target="_blank"
               rel="noopener"
               style={{ width: "100%" }}
