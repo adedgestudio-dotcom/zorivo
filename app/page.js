@@ -417,7 +417,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="footer">zorivo · digital innovation studio · 2025</div>
+        <div className="footer">zorivo · digital innovation studio</div>
       </div>
     </>
   );
