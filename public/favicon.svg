@@ -1,13 +1,57 @@
 <svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
-  <circle cx="250" cy="250" r="245" fill="#000000"/>
-  <polygon points="169.57,132.97 224.12,110.38 219.61,77.66 280.39,77.66 275.88,110.38 330.43,132.97 350.38,106.65 393.35,149.62 367.03,169.57 389.62,224.12 422.34,219.61 422.34,280.39 389.62,275.88 367.03,330.43 393.35,350.38 350.38,393.35 330.43,367.03 275.88,389.62 280.39,422.34 219.61,422.34 224.12,389.62 169.57,367.03 149.62,393.35 106.65,350.38 132.97,330.43 110.38,275.88 77.66,280.39 77.66,219.61 110.38,224.12 132.97,169.57 106.65,149.62 149.62,106.65"
-    fill="none" stroke="#ffffff" stroke-width="32" stroke-linejoin="round"/>
-  <polyline points="196,205 148,250 196,295"
-    fill="none" stroke="#ffffff" stroke-width="34"
-    stroke-linecap="round" stroke-linejoin="round"/>
-  <polyline points="304,205 352,250 304,295"
-    fill="none" stroke="#ffffff" stroke-width="34"
-    stroke-linecap="round" stroke-linejoin="round"/>
-  <line x1="226" y1="305" x2="274" y2="195"
-    stroke="#ffffff" stroke-width="34" stroke-linecap="round"/>
+  <!-- Light gradient background -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f7fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e1e4e8;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6e40ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f97316;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="500" fill="url(#bgGrad)"/>
+
+  <!-- Gear/Settings icon - techy feel -->
+  <polygon
+    points="169.57,132.97 224.12,110.38 219.61,77.66 280.39,77.66 275.88,110.38 330.43,132.97 350.38,106.65 393.35,149.62 367.03,169.57 389.62,224.12 422.34,219.61 422.34,280.39 389.62,275.88 367.03,330.43 393.35,350.38 350.38,393.35 330.43,367.03 275.88,389.62 280.39,422.34 219.61,422.34 224.12,389.62 169.57,367.03 149.62,393.35 106.65,350.38 132.97,330.43 110.38,275.88 77.66,280.39 77.66,219.61 110.38,224.12 132.97,169.57 106.65,149.62 149.62,106.65"
+    fill="none"
+    stroke="url(#purpleGrad)"
+    stroke-width="22"
+    stroke-linejoin="round"/>
+
+  <!-- Left bracket - cyan -->
+  <polyline
+    points="196,205 148,250 196,295"
+    fill="none"
+    stroke="url(#cyanGrad)"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+
+  <!-- Right bracket - orange -->
+  <polyline
+    points="304,205 352,250 304,295"
+    fill="none"
+    stroke="url(#orangeGrad)"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"/>
+
+  <!-- Slash - purple -->
+  <line
+    x1="226" y1="305" x2="274" y2="195"
+    stroke="url(#purpleGrad)"
+    stroke-width="26"
+    stroke-linecap="round"/>
 </svg>

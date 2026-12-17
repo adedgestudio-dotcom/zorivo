@@ -9,6 +9,8 @@ export async function GET() {
     "TEL;TYPE=CELL:+916382469764",
     "EMAIL:zorivoworks@gmail.com",
     "URL:https://zorivo.in",
+    "URL:https://pakki-baat.in",
+    "NOTE:Our Products: pakki-baat.in",
     "END:VCARD",
   ].join("\r\n");
 
