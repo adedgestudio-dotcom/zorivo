@@ -6,7 +6,7 @@ export async function GET() {
     "N:Bharmal;Sarrah;;;",
     "ORG:Zorivo",
     "TITLE:Founder & Developer",
-    "TEL;TYPE=CELL:+919940611281",
+    "TEL;TYPE=CELL:+916382469764",
     "EMAIL:zorivoworks@gmail.com",
     "URL:https://zorivo.in",
     "END:VCARD",

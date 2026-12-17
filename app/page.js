@@ -101,7 +101,7 @@ export default function Home() {
           <div className="contacts">
             {/* Phone */}
             <div className="contact-row">
-              <a className="action-btn has-copy" href="tel:+919940611281">
+              <a className="action-btn has-copy" href="tel:+916382469764">
                 <div className="action-icon">
                   <svg viewBox="0 0 18 18" fill="none">
                     <path
@@ -114,7 +114,7 @@ export default function Home() {
                 </div>
                 <div className="action-info">
                   <div className="action-label">Phone</div>
-                  <div className="action-value">+91 99406 11281</div>
+                  <div className="action-value">+91 63824 69764</div>
                 </div>
                 <button
                   id="copyPhone"
@@ -122,7 +122,7 @@ export default function Home() {
                   onClick={(e) => {
                     e.preventDefault();
                     e.stopPropagation();
-                    copyText("+919940611281", "copyPhone");
+                    copyText("+916382469764", "copyPhone");
                   }}
                   title="Copy number"
                 >
@@ -212,7 +212,7 @@ export default function Home() {
             {/* WhatsApp */}
             <a
               className="action-btn whatsapp"
-              href="https://wa.me/919940611281?text=Hi%20Sarrah%2C%20I%20found%20your%20contact%20via%20Zorivo!"
+              href="https://wa.me/916382469764?text=Hi%20Sarrah%2C%20I%20found%20your%20contact%20via%20Zorivo!"
               target="_blank"
               rel="noopener"
               style={{ width: "100%" }}
