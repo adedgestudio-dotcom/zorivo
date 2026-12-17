@@ -94,13 +94,13 @@ export default function Home() {
                 strokeLinecap="round"
                 strokeLinejoin="round"
               />
-              {/* Forward slash — dark */}
+              {/* Forward slash — purple for visibility */}
               <line
                 x1="226"
                 y1="305"
                 x2="274"
                 y2="195"
-                stroke="#1a1a2e"
+                stroke="#6e40ff"
                 strokeWidth="15"
                 strokeLinecap="round"
               />
