@@ -74,6 +74,7 @@ export default function Home() {
                 stroke="#6e40ff"
                 strokeWidth="13"
                 strokeLinejoin="round"
+                opacity="0.25"
               />
               <polyline
                 points="196,205 148,250 196,295"
@@ -81,6 +82,7 @@ export default function Home() {
                 stroke="#00d4ff"
                 strokeWidth="15"
                 strokeLinecap="round"
+                opacity="0.3"
               />
             </svg>
 

@@ -133,7 +133,7 @@ body {
   right: 0;
   width: 140px;
   height: 140px;
-  opacity: 0.08;
+  opacity: 1;
   pointer-events: none;
 }
 
