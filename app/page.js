@@ -71,16 +71,15 @@ export default function Home() {
               <polygon
                 points="169.57,132.97 224.12,110.38 219.61,77.66 280.39,77.66 275.88,110.38 330.43,132.97 350.38,106.65 393.35,149.62 367.03,169.57 389.62,224.12 422.34,219.61 422.34,280.39 389.62,275.88 367.03,330.43 393.35,350.38 350.38,393.35 330.43,367.03 275.88,389.62 280.39,422.34 219.61,422.34 224.12,389.62 169.57,367.03 149.62,393.35 106.65,350.38 132.97,330.43 110.38,275.88 77.66,280.39 77.66,219.61 110.38,224.12 132.97,169.57 106.65,149.62 149.62,106.65"
                 fill="none"
-                stroke="#b8a4ff"
+                stroke="#6e40ff"
                 strokeWidth="13"
                 strokeLinejoin="round"
               />
               <polyline
                 points="196,205 148,250 196,295"
                 fill="none"
-                stroke="#b8a4ff"
+                stroke="#00d4ff"
                 strokeWidth="15"
-                strokeLinec
                 strokeLinecap="round"
               />
             </svg>
@@ -106,7 +105,7 @@ export default function Home() {
                   <svg viewBox="0 0 18 18" fill="none">
                     <path
                       d="M3 2.5h3l1.5 4-2 1.2s1 3.3 4.3 4.3l1.2-2L15 11.5v3c0 .3-.3.5-.5.5C6 15 2.5 8 2.5 3c0-.3.2-.5.5-.5Z"
-                      stroke="#47ffe8"
+                      stroke="#00d4ff"
                       strokeWidth="1.3"
                       strokeLinejoin="round"
                     />
@@ -162,12 +161,12 @@ export default function Home() {
                       width="13"
                       height="10"
                       rx="2"
-                      stroke="#b8a4ff"
+                      stroke="#6e40ff"
                       strokeWidth="1.3"
                     />
                     <path
                       d="M2.5 6l6.5 4.5 6.5-4.5"
-                      stroke="#b8a4ff"
+                      stroke="#6e40ff"
                       strokeWidth="1.3"
                       strokeLinecap="round"
                     />
@@ -268,15 +267,15 @@ export default function Home() {
                     width="14"
                     height="10"
                     rx="2"
-                    stroke="#47ffe8"
+                    stroke="#00d4ff"
                     strokeWidth="1.3"
                   />
                   <path
                     d="M6 5V3.5A1.5 1.5 0 0 1 7.5 2h3A1.5 1.5 0 0 1 12 3.5V5"
-                    stroke="#47ffe8"
+                    stroke="#00d4ff"
                     strokeWidth="1.3"
                   />
-                  <path d="M2 8h14" stroke="#47ffe8" strokeWidth="1.3" />
+                  <path d="M2 8h14" stroke="#00d4ff" strokeWidth="1.3" />
                 </svg>
               </div>
               <div className="action-info">
@@ -292,7 +291,57 @@ export default function Home() {
               >
                 <path
                   d="M3 11L11 3M11 3H5M11 3v6"
-                  stroke="#47ffe8"
+                  stroke="#00d4ff"
+                  strokeWidth="1.3"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </a>
+
+            {/* Our Products */}
+            <a
+              className="action-btn products"
+              href="https://pakki-baat.in"
+              target="_blank"
+              rel="noopener"
+              style={{ width: "100%" }}
+            >
+              <div className="action-icon">
+                <svg viewBox="0 0 18 18" fill="none">
+                  <rect
+                    x="2.5"
+                    y="2.5"
+                    width="13"
+                    height="13"
+                    rx="2"
+                    stroke="#ff6b35"
+                    strokeWidth="1.3"
+                  />
+                  <path
+                    d="M6 2.5V6a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1V2.5"
+                    stroke="#ff6b35"
+                    strokeWidth="1.3"
+                  />
+                  <circle cx="6.5" cy="11" r="0.8" fill="#ff6b35" />
+                  <circle cx="9" cy="11" r="0.8" fill="#ff6b35" />
+                  <circle cx="11.5" cy="11" r="0.8" fill="#ff6b35" />
+                </svg>
+              </div>
+              <div className="action-info">
+                <div className="action-label">Our Products</div>
+                <div className="action-value">pakki-baat.in</div>
+              </div>
+              <svg
+                className="action-arrow"
+                width="14"
+                height="14"
+                viewBox="0 0 14 14"
+                fill="none"
+              >
+                <path
+                  d="M3 11L11 3M11 3H5M11 3v6"
+                  stroke="#ff6b35"
                   strokeWidth="1.3"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -310,14 +359,14 @@ export default function Home() {
                 <svg viewBox="0 0 18 18" fill="none">
                   <path
                     d="M9 2v10m0 0L6 9m3 3l3-3"
-                    stroke="#b8a4ff"
+                    stroke="#6e40ff"
                     strokeWidth="1.3"
                     strokeLinecap="round"
                     strokeLinejoin="round"
                   />
                   <path
                     d="M3 12v2a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-2"
-                    stroke="#b8a4ff"
+                    stroke="#6e40ff"
                     strokeWidth="1.3"
                     strokeLinecap="round"
                   />
